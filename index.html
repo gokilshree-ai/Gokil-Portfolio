@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gokilshree E S | AI & Data Science Portfolio</title>
+    
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (via CDN for immediate use) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#6d28d9', /* Purple */
+                        secondary: '#06b6d4', /* Cyan */
+                        darkbg: '#0f172a',
+                        glassbg: 'rgba(30, 41, 59, 0.7)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-darkbg text-slate-200 antialiased selection:bg-primary selection:text-white relative overflow-x-hidden">
+
+    <!-- Background decorative blobs -->
+    <div class="fixed top-0 left-0 w-full h-full overflow-hidden pointer-events-none -z-10">
+        <div class="absolute top-[-10%] left-[-10%] w-[40vw] h-[40vw] rounded-full bg-primary/20 blur-[120px]"></div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-[40vw] h-[40vw] rounded-full bg-secondary/20 blur-[120px]"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="text-2xl font-bold gradient-text tracking-wider">GES.</a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#about" class="hover:text-secondary transition-colors">About</a>
+                <a href="#skills" class="hover:text-secondary transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-secondary transition-colors">Projects</a>
+                <a href="#experience" class="hover:text-secondary transition-colors">Experience</a>
+                <a href="#contact" class="hover:text-secondary transition-colors">Contact</a>
+            </div>
+            <a href="#contact" class="hidden md:block px-5 py-2 rounded-full bg-gradient-to-r from-primary to-secondary text-white font-semibold hover:scale-105 transition-transform">Hire Me</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-20 px-6">
+        <div class="max-w-5xl mx-auto text-center" data-aos="fade-up" data-aos-duration="1000">
+            <h2 class="text-secondary font-medium tracking-widest uppercase mb-4 text-sm md:text-base">Welcome to my universe</h2>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-extrabold mb-6 leading-tight">
+                Hi, I'm <br/>
+                <span class="gradient-text">Gokilshree E S</span>
+            </h1>
+            <div class="text-xl md:text-3xl text-slate-300 mb-8 h-10 font-light">
+                I am a <span id="typewriter" class="font-semibold text-white"></span><span class="cursor">|</span>
+            </div>
+            <p class="max-w-2xl mx-auto text-slate-400 mb-10 text-lg">
+                Turning raw data into meaningful insights and solving real-world problems using Artificial Intelligence.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#projects" class="px-8 py-3 rounded-full bg-slate-100 text-slate-900 font-bold hover:bg-white transition-colors w-full sm:w-auto">View My Work</a>
+                <a href="#" class="px-8 py-3 rounded-full glass-card border border-slate-700 font-medium hover:border-secondary transition-colors flex items-center justify-center gap-2 w-full sm:w-auto">
+                    <span>Download Resume</span> <i class="fa-solid fa-download text-sm"></i>
+                </a>
+            </div>
+            <div class="mt-12 flex justify-center gap-6">
+                <a href="https://www.linkedin.com/in/gokilshree-e-s-734179290" target="_blank" class="text-slate-400 hover:text-[#0077b5] text-2xl transition-colors hover:scale-110 transform"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/gokilshree-ai" target="_blank" class="text-slate-400 hover:text-white text-2xl transition-colors hover:scale-110 transform"><i class="fa-brands fa-github"></i></a>
+                <a href="mailto:gokilshree.23ad@kct.ac.in" class="text-slate-400 hover:text-secondary text-2xl transition-colors hover:scale-110 transform"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 relative">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row gap-12 items-center">
+                <div class="w-full md:w-1/2" data-aos="fade-right">
+                    <div class="glass-card p-1 rounded-2xl">
+                        <div class="bg-slate-800/50 rounded-xl p-8 h-full">
+                            <i class="fa-solid fa-microchip text-4xl text-primary mb-6"></i>
+                            <h2 class="text-3xl font-bold mb-6">About Me</h2>
+                            <p class="text-slate-300 leading-relaxed text-lg">
+                                AI & Data Science student with hands-on experience in machine learning, data analysis, and model development. Skilled in Python and SQL with the ability to turn raw data into meaningful insights. Passionate about solving real-world problems using AI.
+                            </p>
+                            <div class="mt-8 grid grid-cols-2 gap-4">
+                                <div>
+                                    <h4 class="text-secondary font-semibold">Location</h4>
+                                    <p class="text-slate-400">Tiruppur, TN</p>
+                                </div>
+                                <div>
+                                    <h4 class="text-secondary font-semibold">Email</h4>
+                                    <p class="text-slate-400 truncate text-sm">gokilshree.23ad@kct.ac.in</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Education Timeline -->
+                <div class="w-full md:w-1/2" data-aos="fade-left">
+                    <h3 class="text-2xl font-bold mb-8 flex items-center gap-3"><i class="fa-solid fa-graduation-cap text-secondary"></i> Education</h3>
+                    <div class="space-y-6 border-l-2 border-slate-700 pl-6 relative relative-timeline">
+                        <div class="relative">
+                            <span class="absolute -left-[33px] top-1 w-4 h-4 rounded-full bg-primary border-4 border-darkbg"></span>
+                            <span class="text-sm text-secondary font-semibold tracking-wider">2023 - 2027</span>
+                            <h4 class="text-lg font-bold mt-1">B.Tech AI & Data Science</h4>
+                            <p class="text-slate-400">Kumaraguru College of Technology</p>
+                            <span class="inline-block mt-2 text-xs font-medium px-2 py-1 bg-slate-800 rounded text-slate-300">CGPA: 7.66</span>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -left-[33px] top-1 w-4 h-4 rounded-full bg-slate-600 border-4 border-darkbg"></span>
+                            <span class="text-sm text-slate-400 font-semibold tracking-wider">HSC</span>
+                            <h4 class="text-lg text-slate-200 mt-1">Maths & Biology</h4>
+                            <span class="inline-block mt-2 text-xs font-medium px-2 py-1 bg-slate-800 rounded text-slate-300">Score: 88%</span>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -left-[33px] top-1 w-4 h-4 rounded-full bg-slate-600 border-4 border-darkbg"></span>
+                            <span class="text-sm text-slate-400 font-semibold tracking-wider">SSLC</span>
+                            <h4 class="text-lg text-slate-200 mt-1">Maths & Science</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-6 bg-slate-900/50 relative">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-5xl font-bold text-center mb-16"><span class="gradient-text">Arsenal</span> & Expertise</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Tech Skills -->
+                <div class="glass-card p-8 rounded-2xl" data-aos="fade-up" data-aos-delay="0">
+                    <h3 class="text-xl font-bold mb-6 flex items-center gap-3"><i class="fa-solid fa-code text-primary"></i> Tech Skills</h3>
+                    <div class="space-y-4">
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-1 text-sm"><span class="font-medium">Python</span><span class="text-slate-400">Advanced</span></div>
+                            <div class="w-full bg-slate-800 rounded-full h-2"><div class="bg-gradient-to-r from-primary to-secondary h-2 rounded-full" style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-1 text-sm"><span class="font-medium">SQL</span><span class="text-slate-400">Intermediate</span></div>
+                            <div class="w-full bg-slate-800 rounded-full h-2"><div class="bg-gradient-to-r from-primary to-secondary h-2 rounded-full" style="width: 75%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-1 text-sm"><span class="font-medium">R</span><span class="text-slate-400">Basic</span></div>
+                            <div class="w-full bg-slate-800 rounded-full h-2"><div class="bg-gradient-to-r from-primary to-secondary h-2 rounded-full" style="width: 50%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-1 text-sm"><span class="font-medium">Excel & Canva</span><span class="text-slate-400">Pro</span></div>
+                            <div class="w-full bg-slate-800 rounded-full h-2"><div class="bg-gradient-to-r from-primary to-secondary h-2 rounded-full" style="width: 95%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="glass-card p-8 rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-xl font-bold mb-6 flex items-center gap-3"><i class="fa-solid fa-brain text-secondary"></i> Soft Skills</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 rounded-full bg-slate-800/80 border border-slate-700 text-sm">Analytical Thinking</span>
+                        <span class="px-4 py-2 rounded-full bg-slate-800/80 border border-slate-700 text-sm">Leadership</span>
+                        <span class="px-4 py-2 rounded-full bg-slate-800/80 border border-slate-700 text-sm">Communication</span>
+                        <span class="px-4 py-2 rounded-full bg-slate-800/80 border border-slate-700 text-sm">Adaptability</span>
+                        <span class="px-4 py-2 rounded-full bg-slate-800/80 border border-slate-700 text-sm">Active Listening</span>
+                    </div>
+                </div>
+
+                <!-- Interests & Languages -->
+                <div class="glass-card p-8 rounded-2xl" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-xl font-bold mb-6 flex items-center gap-3"><i class="fa-solid fa-globe text-primary"></i> Languages & Interests</h3>
+                    <div class="mb-6">
+                        <h4 class="text-sm text-slate-400 mb-2 uppercase tracking-wide">Languages</h4>
+                        <div class="flex gap-4 font-medium">
+                            <span class="text-secondary">Tamil</span> • <span>English</span> • <span>Hindi</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-sm text-slate-400 mb-2 uppercase tracking-wide">Interests</h4>
+                        <ul class="text-sm space-y-2 text-slate-300">
+                            <li><i class="fa-solid fa-angle-right text-primary mr-2"></i> Canva Design (Invitations)</li>
+                            <li><i class="fa-solid fa-angle-right text-primary mr-2"></i> Event Management</li>
+                            <li><i class="fa-solid fa-angle-right text-primary mr-2"></i> Team Coordination</li>
+                            <li><i class="fa-solid fa-angle-right text-primary mr-2"></i> Continuous Learning</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-5xl font-bold text-center mb-4">Selected <span class="gradient-text">Projects</span></h2>
+            <p class="text-center text-slate-400 mb-16 max-w-2xl mx-auto">Showcasing academic rigor and practical application in machine learning and data engineering.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="project-card group rounded-2xl overflow-hidden glass-card transition-all" data-aos="fade-up" data-aos-delay="0">
+                    <div class="h-48 bg-gradient-to-br from-slate-800 to-slate-900 border-b border-slate-700 flex items-center justify-center p-6 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <i class="fa-solid fa-stethoscope text-6xl text-slate-600 group-hover:text-primary transition-colors duration-500 group-hover:scale-110 transform"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-xs font-semibold text-secondary mb-2 uppercase tracking-wider">AI / NLP</div>
+                        <h3 class="text-xl font-bold mb-3">MedScribe</h3>
+                        <p class="text-slate-400 text-sm mb-4 line-clamp-3">AI Medical Report Generator that converts multilingual speech into structured clinical text with real-time translation, drastically reducing manual errors.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs px-2 py-1 bg-slate-800 rounded">Python</span>
+                            <span class="text-xs px-2 py-1 bg-slate-800 rounded">Speech-to-Text</span>
+                            <span class="text-xs px-2 py-1 bg-slate-800 rounded">NLP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card group rounded-2xl overflow-hidden glass-card transition-all" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-48 bg-gradient-to-br from-slate-800 to-slate-900 border-b border-slate-700 flex items-center justify-center p-6 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-secondary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <i class="fa-solid fa-leaf text-6xl text-slate-600 group-hover:text-secondary transition-colors duration-500 group-hover:scale-110 transform"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-xs font-semibold text-primary mb-2 uppercase tracking-wider">Data Analytics / ML</div>
+                        <h3 class="text-xl font-bold mb-3">Smart Agri Twin</h3>
+                        <p class="text-slate-400 text-sm mb-4 line-clamp-3">Agricultural Intelligence Platform analyzing soil and market data to predict the best crops and optimal selling times, visualized through interactive dashboards.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs px-2 py-1 bg-slate-800 rounded">Data Analysis</span>
+                            <span class="text-xs px-2 py-1 bg-slate-800 rounded">Dashboards</span>
+                            <span class="text-xs px-2 py-1 bg-slate-800 rounded">Predictive ML</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card group rounded-2xl overflow-hidden glass-card transition-all" data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-48 bg-gradient-to-br from-slate-800 to-slate-900 border-b border-slate-700 flex items-center justify-center p-6 relative overflow-hidden relative">
+                        <!-- Ongoing badge -->
+                        <div class="absolute top-4 right-4 bg-primary/20 text-primary border border-primary/30 text-xs px-2 py-1 rounded-full animate-pulse-slow font-medium z-10">Ongoing</div>
+                        
+                        <div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-secondary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <i class="fa-solid fa-bullseye text-6xl text-slate-600 group-hover:text-white transition-colors duration-500 group-hover:scale-110 transform"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-xs font-semibold text-[#a855f7] mb-2 uppercase tracking-wider">Automation / AI</div>
+                        <h3 class="text-xl font-bold mb-3">AI Marketing OS</h3>
+                        <p class="text-slate-400 text-sm mb-4 line-clamp-3">AI-powered marketing automation system integrating CRM capabilities, generative content creation, and sophisticated workflow automation.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs px-2 py-1 bg-slate-800 rounded">GenAI</span>
+                            <span class="text-xs px-2 py-1 bg-slate-800 rounded">Automation</span>
+                            <span class="text-xs px-2 py-1 bg-slate-800 rounded">OS Arch</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Certifications -->
+    <section id="experience" class="py-20 px-6 bg-slate-900/50">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col lg:flex-row gap-12">
+                
+                <!-- Experience -->
+                <div class="w-full lg:w-1/2" data-aos="fade-right">
+                    <h2 class="text-3xl font-bold mb-10"><span class="gradient-text">Leadership</span> & Exp.</h2>
+                    <div class="space-y-6">
+                        <div class="glass-card p-6 rounded-2xl relative overflow-hidden group">
+                            <div class="absolute top-0 left-0 w-1 h-full bg-primary group-hover:w-full group-hover:opacity-10 transition-all duration-300"></div>
+                            <div class="flex justify-between items-start mb-2 relative z-10">
+                                <div>
+                                    <h3 class="text-xl font-bold text-white">Chief Executive Officer</h3>
+                                    <p class="text-secondary font-medium text-sm">Namma Café</p>
+                                </div>
+                                <span class="text-xs py-1 px-2 bg-slate-800 rounded text-slate-300">2025 - Present</span>
+                            </div>
+                            <p class="text-slate-400 text-sm mt-3 relative z-10">Leading administrative operations, demonstrating highly effective team coordination and management skills.</p>
+                        </div>
+
+                        <div class="glass-card p-6 rounded-2xl relative overflow-hidden group">
+                            <div class="absolute top-0 left-0 w-1 h-full bg-secondary group-hover:w-full group-hover:opacity-10 transition-all duration-300"></div>
+                            <div class="flex justify-between items-start mb-2 relative z-10">
+                                <div>
+                                    <h3 class="text-xl font-bold text-white">Social Intern & Mentor</h3>
+                                    <p class="text-secondary font-medium text-sm">Tech Projects</p>
+                                </div>
+                            </div>
+                            <p class="text-slate-400 text-sm mt-3 relative z-10">Mentored juniors in technical projects, fostering learning, resolving blockers, and guiding strategic technical execution.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="w-full lg:w-1/2" data-aos="fade-left">
+                    <h2 class="text-3xl font-bold mb-10"><span class="gradient-text">Certifications</span></h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="glass-card p-5 rounded-2xl flex items-start gap-4 hover:-translate-y-1 transition-transform border border-slate-700 hover:border-primary/50">
+                            <div class="bg-slate-800 p-3 rounded-lg text-primary"><i class="fa-solid fa-chart-pie text-xl"></i></div>
+                            <div>
+                                <h4 class="font-bold text-sm text-white leading-tight mb-1">Data Visualization</h4>
+                                <p class="text-xs text-slate-400">University of Illinois (Coursera)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="glass-card p-5 rounded-2xl flex items-start gap-4 hover:-translate-y-1 transition-transform border border-slate-700 hover:border-secondary/50">
+                            <div class="bg-slate-800 p-3 rounded-lg text-secondary"><i class="fa-solid fa-cloud text-xl"></i></div>
+                            <div>
+                                <h4 class="font-bold text-sm text-white leading-tight mb-1">Cloud Computing Basics</h4>
+                                <p class="text-xs text-slate-400">LearnQuest (Coursera)</p>
+                            </div>
+                        </div>
+
+                        <div class="glass-card p-5 rounded-2xl flex items-start gap-4 hover:-translate-y-1 transition-transform border border-slate-700 hover:border-primary/50">
+                            <div class="bg-slate-800 p-3 rounded-lg text-primary"><i class="fa-brands fa-python text-xl"></i></div>
+                            <div>
+                                <h4 class="font-bold text-sm text-white leading-tight mb-1">Machine Learning with Python</h4>
+                                <p class="text-xs text-slate-400">LinkedIn Learning</p>
+                            </div>
+                        </div>
+
+                        <div class="glass-card p-5 rounded-2xl flex items-start gap-4 hover:-translate-y-1 transition-transform border border-slate-700 hover:border-secondary/50">
+                            <div class="bg-slate-800 p-3 rounded-lg text-secondary"><i class="fa-solid fa-database text-xl"></i></div>
+                            <div>
+                                <h4 class="font-bold text-sm text-white leading-tight mb-1">Data Mining in Python</h4>
+                                <p class="text-xs text-slate-400">LinkedIn Learning</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6 relative overflow-hidden">
+        <div class="absolute flex items-center justify-center inset-0 z-0 opacity-30 pointer-events-none">
+            <h1 class="text-[15vw] font-black text-slate-800 whitespace-nowrap select-none">GET IN TOUCH</h1>
+        </div>
+        <div class="max-w-4xl mx-auto relative z-10 glass-card p-8 md:p-12 rounded-3xl" data-aos="zoom-in">
+            <div class="text-center mb-10">
+                <h2 class="text-4xl font-bold mb-4">Let's build the <span class="gradient-text">Future</span></h2>
+                <p class="text-slate-400">Open for opportunities, collaborations, and discussions on AI/ML innovations.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Info -->
+                <div class="space-y-6">
+                    <a href="mailto:gokilshree.23ad@kct.ac.in" class="flex items-center gap-4 group">
+                        <div class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-slate-400">Email Me</p>
+                            <p class="font-medium text-slate-200 group-hover:text-primary transition-colors">gokilshree.23ad@kct.ac.in</p>
+                        </div>
+                    </a>
+                    
+                    <a href="tel:+919363041124" class="flex items-center gap-4 group">
+                        <div class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-white transition-colors">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-slate-400">Call Me</p>
+                            <p class="font-medium text-slate-200 group-hover:text-secondary transition-colors">+91 9363041124</p>
+                        </div>
+                    </a>
+
+                    <div class="flex gap-4 mt-8">
+                        <a href="https://www.linkedin.com/in/gokilshree-e-s-734179290" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-[#0077b5] hover:text-white transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/gokilshree-ai" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-white hover:text-slate-900 transition-colors"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div>
+                    <form class="space-y-4" onsubmit="event.preventDefault(); alert('In a production environment, this would send an email! Connect via LinkedIn for now.');">
+                        <div>
+                            <input type="text" placeholder="Your Name" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-primary transition-colors text-white placeholder-slate-500" required>
+                        </div>
+                        <div>
+                            <input type="email" placeholder="Your Email" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-primary transition-colors text-white placeholder-slate-500" required>
+                        </div>
+                        <div>
+                            <textarea placeholder="Message" rows="4" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-primary transition-colors text-white placeholder-slate-500 resize-none" required></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3 rounded-lg bg-gradient-to-r from-primary to-secondary text-white font-bold hover:shadow-[0_0_20px_rgba(109,40,217,0.4)] transition-shadow">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800 py-8 text-center text-slate-500 text-sm">
+        <p>&copy; 2026 Gokilshree E S. All rights reserved. <br/> Built with purpose & passion.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

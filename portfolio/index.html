@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gokilshree E S | AI & Data Science Portfolio</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="bg-dark text-light antialiased selection-bg">
+    
+    <!-- Background Elements -->
+    <div class="glow-orb glow-top-left"></div>
+    <div class="glow-orb glow-bottom-right"></div>
+    <div class="noise-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav active" id="navbar">
+        <div class="container nav-content">
+            <a href="#home" class="logo">Gokil<span>AI</span></a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link"><span class="btn-primary-small">Contact</span></a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu glass-panel" id="mobileMenu">
+        <ul>
+            <li><a href="#about" class="mobile-nav-link">About</a></li>
+            <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+            <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+            <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+            <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero section-spacing relative">
+        <div class="container hero-container grid-2-cols align-center">
+            <div class="hero-left fade-in-up">
+                <p class="greeting gradient-text uppercase tracking-wid">Welcome, I am</p>
+                <h1 class="hero-title">Gokilshree E S</h1>
+                <h2 class="hero-subtitle">
+                    <span class="typed-text gradient-text"></span><span class="cursor">&nbsp;</span>
+                </h2>
+                <p class="hero-desc text-muted">
+                    Transforming raw data into meaningful insights and building intelligent solutions. 
+                    Passionate about the intersection of AI, medical technology, and predictive analytics.
+                </p>
+                <div class="hero-cta grid-auto-flow">
+                    <a href="#projects" class="btn btn-primary shadow-glow">View Projects</a>
+                    <a href="#" class="btn btn-outline glass-panel"><i class="fas fa-download mr-2"></i> Resume</a>
+                </div>
+                <div class="social-links mt-6">
+                    <a href="https://github.com/gokilshree-ai" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/gokilshree-e-s-734179290" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:gokilshree.23ad@kct.ac.in" class="social-icon"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="hero-right pl-6 reveal-right">
+                <div class="image-wrapper relative group">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-primary to-secondary rounded-full blur-3xl opacity-20 group-hover:opacity-40 transition duration-500"></div>
+                    <div class="tech-sphere glass-panel">
+                        <div class="sphere-center">AI</div>
+                        <div class="orbit orb-1"><i class="fab fa-python pointer-events-none"></i></div>
+                        <div class="orbit orb-2"><i class="fas fa-database pointer-events-none"></i></div>
+                        <div class="orbit orb-3"><i class="fas fa-chart-line pointer-events-none"></i></div>
+                        <div class="orbit orb-4"><i class="fas fa-microchip pointer-events-none"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-spacing relative z-10">
+        <div class="container section-header text-center reveal-up">
+            <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+            <div class="title-underline"></div>
+        </div>
+        
+        <div class="container about-container">
+            <div class="glass-card about-card reveal-up">
+                <div class="about-icon"><i class="fas fa-brain gradient-text"></i></div>
+                <p class="about-text">
+                    "I am an AI & Data Science student with hands-on experience in machine learning, data analysis, and model development. Skilled in Python and SQL with a proven ability to turn raw data into meaningful insights. Passionate about solving real-world problems using AI and developing scalable intelligence solutions."
+                </p>
+                
+                <div class="about-stats-grid mt-8">
+                    <div class="stat-item">
+                        <span class="stat-val gradient-text">7.66</span>
+                        <span class="stat-label">CGPA</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-val gradient-text">3+</span>
+                        <span class="stat-label">Major Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-val gradient-text">4+</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-spacing relative">
+        <div class="container section-header text-center reveal-up">
+            <h2 class="section-title">Core <span class="gradient-text">Skills</span></h2>
+            <div class="title-underline"></div>
+        </div>
+
+        <div class="container skills-grid">
+            <div class="glass-card skill-category reveal-left">
+                <h3><i class="fas fa-code mr-2 text-primary"></i> Programming & Languages</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
+                    <span class="skill-tag"><i class="fas fa-database"></i> SQL (Basic)</span>
+                    <span class="skill-tag"><i class="fas fa-chart-pie"></i> R (Basic)</span>
+                </div>
+            </div>
+            
+            <div class="glass-card skill-category reveal-up">
+                <h3><i class="fas fa-tools mr-2 text-primary"></i> Tools & Software</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag"><i class="fas fa-file-excel"></i> Microsoft Excel</span>
+                    <span class="skill-tag"><i class="fas fa-paint-brush"></i> Canva Design</span>
+                </div>
+            </div>
+
+            <div class="glass-card skill-category reveal-right">
+                <h3><i class="fas fa-users mr-2 text-primary"></i> Soft Skills</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Analytical Thinking</span>
+                    <span class="skill-tag">Leadership</span>
+                    <span class="skill-tag">Communication</span>
+                    <span class="skill-tag">Adaptability</span>
+                    <span class="skill-tag">Active Listening</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-spacing relative">
+        <div class="container section-header text-center reveal-up">
+            <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+            <div class="title-underline"></div>
+        </div>
+
+        <div class="container project-grid">
+            <!-- Project 1 -->
+            <div class="project-card glass-card reveal-up" style="transition-delay: 100ms;">
+                <div class="project-img-placeholder bg-gradient-1">
+                    <i class="fas fa-file-medical-alt fa-4x text-white opacity-50"></i>
+                </div>
+                <div class="project-content">
+                    <div class="project-tags">
+                        <span class="tag">AI/ML</span>
+                        <span class="tag">NLP</span>
+                    </div>
+                    <h3 class="project-title">MedScribe</h3>
+                    <p class="project-subtitle text-primary text-sm font-semibold mb-2">AI Medical Report Generator</p>
+                    <ul class="project-features text-muted">
+                        <li><i class="fas fa-check text-secondary mr-2"></i> Converts multilingual speech into structured clinical text</li>
+                        <li><i class="fas fa-check text-secondary mr-2"></i> Provides real-time translation capabilities</li>
+                        <li><i class="fas fa-check text-secondary mr-2"></i> Significantly reduces manual documentation errors</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card glass-card reveal-up" style="transition-delay: 200ms;">
+                <div class="project-img-placeholder bg-gradient-2">
+                    <i class="fas fa-leaf fa-4x text-white opacity-50"></i>
+                </div>
+                <div class="project-content">
+                    <div class="project-tags">
+                        <span class="tag">Predictive Analytics</span>
+                        <span class="tag">Dashboard</span>
+                    </div>
+                    <h3 class="project-title">Smart Agri Twin</h3>
+                    <p class="project-subtitle text-primary text-sm font-semibold mb-2">Agricultural Intelligence Platform</p>
+                    <ul class="project-features text-muted">
+                        <li><i class="fas fa-check text-secondary mr-2"></i> Analyzes complex soil composition and market data</li>
+                        <li><i class="fas fa-check text-secondary mr-2"></i> Predicts optimal crops and ideal selling times</li>
+                        <li><i class="fas fa-check text-secondary mr-2"></i> Features highly interactive data visualization dashboards</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card glass-card reveal-up" style="transition-delay: 300ms;">
+                <div class="project-img-placeholder bg-gradient-3 relative overflow-hidden">
+                    <div class="absolute top-2 right-2 glowing-badge">Ongoing</div>
+                    <i class="fas fa-bullhorn fa-4x text-white opacity-50"></i>
+                </div>
+                <div class="project-content">
+                    <div class="project-tags">
+                        <span class="tag">AI Automation</span>
+                        <span class="tag">CRM</span>
+                    </div>
+                    <h3 class="project-title">AI Marketing OS</h3>
+                    <p class="project-subtitle text-primary text-sm font-semibold mb-2">AI-powered marketing automation system</p>
+                    <ul class="project-features text-muted">
+                        <li><i class="fas fa-check text-secondary mr-2"></i> Integrated AI-driven CRM functionalities</li>
+                        <li><i class="fas fa-check text-secondary mr-2"></i> Automated content generation pipelines</li>
+                        <li><i class="fas fa-check text-secondary mr-2"></i> Intelligent workflow optimization and scaling</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Education Timeline -->
+    <section id="experience" class="section-spacing relative">
+        <div class="container grid-2-cols timeline-container">
+            
+            <!-- Education -->
+            <div class="timeline-column reveal-left">
+                <h3 class="timeline-header"><i class="fas fa-graduation-cap gradient-text mr-2"></i> Education</h3>
+                <div class="timeline">
+                    <!-- item 1 -->
+                    <div class="timeline-item glass-card hover-glow">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2023 – 2027</div>
+                        <h4 class="timeline-title">B.Tech Artificial Intelligence & Data Science</h4>
+                        <p class="timeline-org text-primary">Kumaraguru College of Technology</p>
+                        <p class="timeline-desc text-muted mt-2"><strong>CGPA:</strong> 7.66. Foundation in ML, Data Structures, Algorithms, and specialized intelligence architectures.</p>
+                    </div>
+                    <!-- item 2 -->
+                    <div class="timeline-item glass-card hover-glow">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Previous</div>
+                        <h4 class="timeline-title">HSC (Maths & Biology)</h4>
+                        <p class="timeline-desc text-muted mt-2">Secured <strong>88%</strong>. Strong foundation in mathematics and biological sciences.</p>
+                    </div>
+                    <!-- item 3 -->
+                    <div class="timeline-item glass-card hover-glow">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Previous</div>
+                        <h4 class="timeline-title">SSLC (Maths & Science)</h4>
+                        <p class="timeline-desc text-muted mt-2">Core science and mathematics fundamentals.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience & Leadership -->
+            <div class="timeline-column reveal-right">
+                <h3 class="timeline-header"><i class="fas fa-briefcase gradient-text mr-2"></i> Leadership & Experience</h3>
+                <div class="timeline">
+                    <!-- item 1 -->
+                    <div class="timeline-item glass-card hover-glow">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2025 – Present</div>
+                        <h4 class="timeline-title">Chief Administrative Officer</h4>
+                        <p class="timeline-org text-primary">Namma Café</p>
+                        <p class="timeline-desc text-muted mt-2">Leading administrative operations, optimizing workflows, and managing team coordination to enhance service efficiency.</p>
+                    </div>
+                    <!-- item 2 -->
+                    <div class="timeline-item glass-card hover-glow">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Past</div>
+                        <h4 class="timeline-title">Social Internship</h4>
+                        <p class="timeline-desc text-muted mt-2">Mentored juniors in technology projects. Guided them through coding best practices, project planning, and execution.</p>
+                    </div>
+                </div>
+
+                 <h3 class="timeline-header mt-10"><i class="fas fa-certificate gradient-text mr-2"></i> Certifications</h3>
+                 <div class="certifications-grid mt-4">
+                     <div class="cert-card glass-panel cert-hover">
+                         <i class="fab fa-coursera text-blue-400 mb-2 text-2xl"></i>
+                         <h5 class="text-sm font-semibold">Data Visualization</h5>
+                         <p class="text-xs text-muted">University of Illinois</p>
+                     </div>
+                     <div class="cert-card glass-panel cert-hover">
+                         <i class="fab fa-coursera text-blue-400 mb-2 text-2xl"></i>
+                         <h5 class="text-sm font-semibold">Cloud Computing Basics</h5>
+                         <p class="text-xs text-muted">LearnQuest</p>
+                     </div>
+                     <div class="cert-card glass-panel cert-hover">
+                         <i class="fab fa-linkedin text-blue-600 mb-2 text-2xl"></i>
+                         <h5 class="text-sm font-semibold">Machine Learning</h5>
+                         <p class="text-xs text-muted">Python</p>
+                     </div>
+                     <div class="cert-card glass-panel cert-hover">
+                         <i class="fab fa-linkedin text-blue-600 mb-2 text-2xl"></i>
+                         <h5 class="text-sm font-semibold">Data Mining</h5>
+                         <p class="text-xs text-muted">Python</p>
+                     </div>
+                 </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-spacing relative">
+        <div class="container section-header text-center reveal-up">
+            <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
+            <div class="title-underline"></div>
+            <p class="text-muted mt-4 max-w-2xl mx-auto">Currently open for new opportunities to collaborate on innovative AI & Data Science projects. Feel free to reach out!</p>
+        </div>
+
+        <div class="container grid-2-cols contact-container mt-10">
+            <div class="contact-info reveal-left">
+                <div class="glass-card contact-card">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:gokilshree.23ad@kct.ac.in" class="text-muted hover:text-primary transition">gokilshree.23ad@kct.ac.in</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-card contact-card mt-4">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <a href="tel:+919363041124" class="text-muted hover:text-primary transition">+91 9363041124</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-card contact-card mt-4">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p class="text-muted">Tiruppur, Tamil Nadu</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper glass-card reveal-right relative z-10">
+                <form class="contact-form" onsubmit="event.preventDefault();">
+                    <div class="form-group pb-4">
+                        <label for="name" class="text-sm font-medium mb-1 block">Full Name</label>
+                        <input type="text" id="name" class="form-control glass-input" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group pb-4">
+                        <label for="email" class="text-sm font-medium mb-1 block">Email Address</label>
+                        <input type="email" id="email" class="form-control glass-input" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group pb-4">
+                        <label for="message" class="text-sm font-medium mb-1 block">Message</label>
+                        <textarea id="message" rows="4" class="form-control glass-input" placeholder="Hello..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-full shadow-glow">Send Message <i class="fas fa-paper-plane ml-2"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer text-center mt-20 relative glass-panel">
+        <div class="container py-8">
+            <h3 class="logo mb-4">Gokil<span>AI</span></h3>
+            <div class="social-links justify-center mb-6">
+                <a href="https://github.com/gokilshree-ai" target="_blank" class="social-icon hover:-translate-y-1 transition"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/gokilshree-e-s-734179290" target="_blank" class="social-icon hover:-translate-y-1 transition"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <p class="text-muted text-sm">&copy; 2026 Gokilshree E S. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./js/main.js"></script>
+</body>
+</html>
